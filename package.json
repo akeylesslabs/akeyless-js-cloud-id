@@ -24,6 +24,6 @@
     "google-auth-library": "^7.0.3"
   },
   "devDependencies": {
-    "akeyless": "^4.3.0"
+    "akeyless": "^5.0.45"
   }
 }
