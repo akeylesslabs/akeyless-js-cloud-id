@@ -19,7 +19,7 @@
   "dependencies": {
     "@aws-sdk/credential-providers": "^3.1090.0",
     "@azure/identity": "^4.8.0",
-    "@google-cloud/iam-credentials": "^3.3.0",
+    "@google-cloud/iam-credentials": "^5.1.0",
     "aws4": "^1.11.0",
     "google-auth-library": "^7.0.3"
   },
